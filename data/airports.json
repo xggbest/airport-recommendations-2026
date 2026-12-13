@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-12
+// 更新时间: 2026-12-13
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-12",
+  "version": "2026-12-13",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -94,6 +94,7 @@
       "不主推",
       "不差钱",
       "不建议长期付费",
+      "不要新购",
       "不限时可选",
       "不限时流量",
       "不限设备",
@@ -131,6 +132,7 @@
       "多地区节点",
       "套餐已核对",
       "套餐涨价",
+      "完全不能用",
       "客户端",
       "客户端接入",
       "家庭共享",
@@ -207,7 +209,15 @@
             "白嫖",
             "试用",
             "按量备用"
-          ]
+          ],
+          "review": {
+            "title": "网际快车机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/wangji-express-airport-review/",
+            "status": "首轮实测",
+            "verdict": "按量备用谨慎推荐",
+            "updated": "2026-06-27",
+            "reviewCount": 1
+          }
         },
         {
           "name": "喵喵网络",
@@ -228,7 +238,15 @@
             "4K秒开",
             "Emby影音",
             "免费试用"
-          ]
+          ],
+          "review": {
+            "title": "喵喵网络机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/",
+            "status": "首轮实测",
+            "verdict": "入门备用谨慎推荐",
+            "updated": "2026-10-08",
+            "reviewCount": 1
+          }
         }
       ]
     },
@@ -256,7 +274,15 @@
             "VLESS",
             "性价比",
             "短周期先试"
-          ]
+          ],
+          "review": {
+            "title": "COCODUCK VPN 机场评测",
+            "url": "https://www.vpsknow.com/reviews/airports/cocoduck-vpn-review/",
+            "status": "首轮实测",
+            "verdict": "短周期观察候选",
+            "updated": "2026-08-04",
+            "reviewCount": 1
+          }
         },
         {
           "name": "轻语机场",
@@ -277,7 +303,15 @@
             "AI解锁",
             "Emby影音",
             "低价入门"
-          ]
+          ],
+          "review": {
+            "title": "轻语机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/qingyu-airport-review/",
+            "status": "首轮实测",
+            "verdict": "入门月付谨慎推荐",
+            "updated": "2026-06-25",
+            "reviewCount": 1
+          }
         },
         {
           "name": "熊猫cloud",
@@ -298,7 +332,15 @@
             "VLESS",
             "低价入门",
             "短周期先试"
-          ]
+          ],
+          "review": {
+            "title": "熊猫cloud机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/cailuyun-airport-review/",
+            "status": "首轮实测",
+            "verdict": "入门月付谨慎推荐",
+            "updated": "2026-09-15",
+            "reviewCount": 1
+          }
         },
         {
           "name": "锦云",
@@ -319,7 +361,15 @@
             "AI解锁",
             "低价入门",
             "短周期先试"
-          ]
+          ],
+          "review": {
+            "title": "锦云机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/jinyun-airport-review/",
+            "status": "首轮实测",
+            "verdict": "低价月付谨慎推荐",
+            "updated": "2026-08-26",
+            "reviewCount": 2
+          }
         },
         {
           "name": "鲤云",
@@ -340,7 +390,15 @@
             "AI解锁",
             "低价入门",
             "短周期先试"
-          ]
+          ],
+          "review": {
+            "title": "鲤云机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/liyun-airport-review/",
+            "status": "首轮实测",
+            "verdict": "低价月付谨慎推荐",
+            "updated": "2026-08-26",
+            "reviewCount": 1
+          }
         },
         {
           "name": "速界",
@@ -361,28 +419,44 @@
             "线路差异明显",
             "不限设备",
             "全节点x1"
-          ]
+          ],
+          "review": {
+            "title": "速界机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/speedworld-airport-review/",
+            "status": "恢复后首轮实测",
+            "verdict": "线路差异明显，先月付",
+            "updated": "2026-11-24",
+            "reviewCount": 1
+          }
         },
         {
           "name": "秒秒云",
           "url": "https://go.uukk.de/miaomiaoyun",
           "coupon": "优惠券: j4u5eVFw（8折）",
           "logoSvg": "/logo/airports/miaomiaoyun.png",
-          "description": "秒秒云 2026-11-09 首轮测评按商店截图展示探花 ¥9/月128GB、榜眼 ¥15/月256GB、状元 ¥29/月512GB，另有 ¥18/季64GB/月、¥29.9/365天100G 与 ¥88 不限时100G；Clash 通用订阅可见 VLESS。洛杉矶样本同晚 YouTube 4K 高低连接并存，ChatGPT/Gemini 可生成，出口为 AS38136 机房 IP，DNS/WebRTC 与测速失败需复查，建议先月付短周期验证。",
+          "description": "秒秒云 2026-12-13 官网商店截图确认三档月付：探花 ¥6/月128G（3 台设备）、榜眼 ¥9/月256G（4 台）、状元 ¥16/月512G（5 台），每 30 天刷新流量，年付约 85 折；另有福气包 365天100G ¥16、200G ¥26，64G/月特惠 ¥18/季，不限时100G ¥88。2026-11-09 首轮测评 Clash 通用订阅可见 VLESS。洛杉矶样本同晚 YouTube 4K 高低连接并存，ChatGPT/Gemini 可生成，出口为 AS38136 机房 IP，DNS/WebRTC 与测速失败需复查，建议先月付短周期验证。",
           "features": [
             "首轮实测已补",
-            "¥9/月128GB起",
+            "¥6/月128G起",
             "Clash VLESS节点",
             "同晚4K吞吐波动"
           ],
           "lineType": "海外中转",
           "accessType": "universal",
-          "pricing": "¥9/月 128GB起",
+          "pricing": "¥6/月 128G起（三档 ¥6/¥9/¥16）",
           "tags": [
             "低价入门",
             "通用订阅",
             "短周期先试"
-          ]
+          ],
+          "review": {
+            "title": "秒秒云机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/",
+            "status": "首轮实测",
+            "verdict": "首轮晚间实测可用，先月付短周期验证；同晚 4K 吞吐波动与机房 IP 需复查",
+            "updated": "2026-12-13",
+            "reviewCount": 1
+          }
         },
         {
           "name": "山水云",
@@ -403,7 +477,15 @@
             "低价入门",
             "通用订阅",
             "短周期先试"
-          ]
+          ],
+          "review": {
+            "title": "山水云机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/shanshuiyun-airport-review/",
+            "status": "首轮实测",
+            "verdict": "低价可用，先月付验证",
+            "updated": "2026-09-13",
+            "reviewCount": 1
+          }
         }
       ]
     },
@@ -433,7 +515,15 @@
             "短周期先试"
           ],
           "isEditorPick": false,
-          "isUnderMaintenance": false
+          "isUnderMaintenance": false,
+          "review": {
+            "title": "Fastlink 机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/fastlink-airport-review/",
+            "status": "首轮实测",
+            "verdict": "短周期验证后可用",
+            "updated": "2026-11-24",
+            "reviewCount": 1
+          }
         },
         {
           "name": "极速Cloud",
@@ -453,7 +543,15 @@
             "VLESS",
             "多地区",
             "隐私待查"
-          ]
+          ],
+          "review": {
+            "title": "极速Cloud 机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/jisucloud-airport-review/",
+            "status": "首轮实测 + 补测",
+            "verdict": "多地区月付谨慎推荐",
+            "updated": "2026-08-26",
+            "reviewCount": 2
+          }
         },
         {
           "name": "Nice加速专线机场",
@@ -474,7 +572,15 @@
             "AI解锁",
             "美国台湾家宽",
             "短周期先试"
-          ]
+          ],
+          "review": {
+            "title": "Nice加速专线机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/nicecc-airport-review/",
+            "status": "首轮实测",
+            "verdict": "专线月付谨慎推荐",
+            "updated": "2026-08-26",
+            "reviewCount": 2
+          }
         },
         {
           "name": "极连云",
@@ -516,28 +622,15 @@
             "套餐已核对",
             "节点波动",
             "短周期验证"
-          ]
-        },
-        {
-          "name": "全球云",
-          "url": "https://go.uukk.de/globalyun",
-          "coupon": "优惠码: qq88（新人8折）；ygjc（8折全场，长期有效）",
-          "logoSvg": "",
-          "description": "全球云，采用企业级 IPLC/IEPL 专线，结合智能负载均衡与三网入口优化，2Gbps+ 带宽接入，晚高峰稳定。原生节点完美解锁 Netflix、Disney+、TikTok 及 ChatGPT。",
-          "features": [
-            "IPLC/IEPL专线",
-            "原生节点流媒体全解锁",
-            "晚高峰高冗余不卡顿",
-            "轻量版年付99元起"
           ],
-          "lineType": "IPLC/IEPL页面口径",
-          "accessType": "dedicated",
-          "pricing": "¥20/月起（年付¥99起）",
-          "tags": [
-            "流媒体",
-            "专线",
-            "高性价比"
-          ]
+          "review": {
+            "title": "光速云机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/guangsu-airport-review/",
+            "status": "首轮实测 + 补测",
+            "verdict": "最新复测大面积 Timeout，当前可用性不足，不作为稳定主力",
+            "updated": "2026-11-24",
+            "reviewCount": 2
+          }
         }
       ]
     },
@@ -565,7 +658,15 @@
             "全球节点",
             "美国视频",
             "注意倍率"
-          ]
+          ],
+          "review": {
+            "title": "TAG 机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/tag-airport-review/",
+            "status": "首轮实测",
+            "verdict": "按节点验证，注意倍率",
+            "updated": "2026-09-08",
+            "reviewCount": 1
+          }
         },
         {
           "name": "MESL",
@@ -586,7 +687,15 @@
             "低调",
             "高端线路",
             "AI友好"
-          ]
+          ],
+          "review": {
+            "title": "MESL 机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/mesl-airport-review/",
+            "status": "首轮实测",
+            "verdict": "主力机场谨慎推荐",
+            "updated": "2026-09-23",
+            "reviewCount": 2
+          }
         },
         {
           "name": "ImmTelecom",
@@ -607,7 +716,15 @@
             "AnyTLS",
             "多地区节点",
             "高端"
-          ]
+          ],
+          "review": {
+            "title": "ImmTelecom 机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/immtelecom-airport-review/",
+            "status": "首轮实测",
+            "verdict": "高端主力候选，短周期谨慎推荐",
+            "updated": "2026-07-14",
+            "reviewCount": 1
+          }
         },
         {
           "name": "肯の机",
@@ -655,7 +772,15 @@
             "Hysteria2",
             "不限时流量",
             "按量备用"
-          ]
+          ],
+          "review": {
+            "title": "喵喵网络机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/",
+            "status": "首轮实测",
+            "verdict": "入门备用谨慎推荐",
+            "updated": "2026-10-08",
+            "reviewCount": 1
+          }
         },
         {
           "name": "魔戒",
@@ -676,7 +801,15 @@
             "按量备用",
             "不限时流量",
             "先小额验证"
-          ]
+          ],
+          "review": {
+            "title": "魔戒机场测评",
+            "url": "https://www.vpsknow.com/reviews/airports/mojie-airport-review/",
+            "status": "首轮实测",
+            "verdict": "小额按量备用，注意 IP 与泄漏风险",
+            "updated": "2026-10-25",
+            "reviewCount": 1
+          }
         },
         {
           "name": "Gatern",
@@ -781,7 +914,15 @@
         "总榜收录",
         "通用订阅",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "智连机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/zhilian-airport-review/",
+        "status": "首轮实测",
+        "verdict": "首轮晚间实测可连，先月付短周期验证；开业日浅、美国机房与 DNS/WebRTC 需复查",
+        "updated": "2026-12-04",
+        "reviewCount": 1
+      }
     },
     {
       "name": "BoostNet",
@@ -802,7 +943,15 @@
         "总榜收录",
         "优先专用客户端",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "BoostNet 机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/boostnet-airport-review/",
+        "status": "首轮实测",
+        "verdict": "首轮晚间实测可连，先月付短周期验证；美国机房出口、DNS/指纹与 Gemini 限制需复查",
+        "updated": "2026-12-04",
+        "reviewCount": 1
+      }
     },
     {
       "name": "Forest",
@@ -823,7 +972,15 @@
         "总榜收录",
         "通用订阅",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "Forest 机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/forest-airport-review/",
+        "status": "首轮实测",
+        "verdict": "首轮晚间实测可连，先月付短周期验证；4K/测速偏弱与机房 IP 需复查",
+        "updated": "2026-11-11",
+        "reviewCount": 1
+      }
     },
     {
       "name": "Bitz Net",
@@ -844,7 +1001,15 @@
         "总榜收录",
         "通用订阅",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "Bitz Net 机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/bitz-net-airport-review/",
+        "status": "首轮实测",
+        "verdict": "首轮晚间实测可用，先试用或短周期验证；机房 IP 与 WebRTC 国内地址需复查",
+        "updated": "2026-11-25",
+        "reviewCount": 1
+      }
     },
     {
       "name": "无忧链接",
@@ -865,7 +1030,15 @@
         "总榜收录",
         "订阅/专用客户端",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "无忧链接机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/wuyoulink-airport-review/",
+        "status": "三轮实测记录",
+        "verdict": "低价备用，先月付观察",
+        "updated": "2026-11-24",
+        "reviewCount": 3
+      }
     },
     {
       "name": "唯兔云",
@@ -886,7 +1059,15 @@
         "客户端",
         "多地区节点",
         "不限时可选"
-      ]
+      ],
+      "review": {
+        "title": "唯兔云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/weituyun-airport-review/",
+        "status": "首轮实测",
+        "verdict": "首轮晚间实测，先月付验证，节点与美国机房 IP 需复查",
+        "updated": "2026-11-24",
+        "reviewCount": 1
+      }
     },
     {
       "name": "一翻云",
@@ -973,6 +1154,28 @@
       ]
     },
     {
+      "name": "全球云",
+      "url": "https://go.uukk.de/globalyun",
+      "coupon": "",
+      "logoSvg": "",
+      "description": "2026-12-13 风险观察：站长实测专用客户端登录报「无法连接到 API，所有主机均不可用」，站内入口跳转的官网现仅剩线路检测页，正常面板进不去，当前完全不能用。现下分类推荐卡并移入风险观察区，不要新购与续费，站内暂停折扣展示，待服务恢复后复查；现有证据只支持风险观察，不定性为已确认跑路。页面标注 IPLC/IEPL 专线、仅提供专用客户端，不提供通用订阅，历史套餐口径 ¥20/月起（年付¥99起）。",
+      "features": [
+        "IPLC/IEPL页面口径",
+        "专用客户端",
+        "风险观察",
+        "完全不能用"
+      ],
+      "lineType": "IPLC/IEPL页面口径",
+      "accessType": "dedicated",
+      "pricing": "¥20/月起（年付¥99起）",
+      "tags": [
+        "专用客户端",
+        "风险观察",
+        "完全不能用",
+        "不要新购"
+      ]
+    },
+    {
       "name": "瞬云",
       "url": "https://go.uukk.de/sy",
       "coupon": "优惠码: 20OFF（新人8折）",
@@ -991,7 +1194,15 @@
         "先月付验证",
         "通用订阅",
         "晚间实测"
-      ]
+      ],
+      "review": {
+        "title": "瞬云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/shunyun-airport-review/",
+        "status": "首轮实测",
+        "verdict": "先月付验证，晚间波动与 IP 风险需复查",
+        "updated": "2026-11-24",
+        "reviewCount": 1
+      }
     },
     {
       "name": "边缘节点",
@@ -1012,7 +1223,15 @@
         "短周期先试",
         "专用客户端",
         "美国实测"
-      ]
+      ],
+      "review": {
+        "title": "边缘节点机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/edgenova-airport-review/",
+        "status": "首轮实测",
+        "verdict": "美国样本可用，先月付验证",
+        "updated": "2026-11-24",
+        "reviewCount": 1
+      }
     },
     {
       "name": "U1S1",
@@ -1054,7 +1273,15 @@
         "总榜收录",
         "试用",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "Happy Vless 机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/happyvless-airport-review/",
+        "status": "首轮实测",
+        "verdict": "可用性已见，先试用再月付",
+        "updated": "2026-10-11",
+        "reviewCount": 1
+      }
     },
     {
       "name": "顺畅网络",
@@ -1076,7 +1303,15 @@
         "低价月付",
         "通用订阅",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "顺畅网络机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/shunchang-network-airport-review/",
+        "status": "首轮实测",
+        "verdict": "低价备用，先月付",
+        "updated": "2026-10-20",
+        "reviewCount": 1
+      }
     },
     {
       "name": "Nexitally",
@@ -1159,7 +1394,15 @@
         "流媒体首轮可用",
         "不主推",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "星岛梦机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/stardream-airport-review/",
+        "status": "复测可用",
+        "verdict": "恢复可用，先月付验证",
+        "updated": "2026-12-07",
+        "reviewCount": 1
+      }
     },
     {
       "name": "灵猫网络",
@@ -1180,7 +1423,15 @@
         "总榜收录",
         "客户端接入",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "灵猫网络机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/lingmao-network-airport-review/",
+        "status": "首轮实测",
+        "verdict": "低价套餐先短期验证",
+        "updated": "2026-11-24",
+        "reviewCount": 1
+      }
     },
     {
       "name": "微风网络",
@@ -1202,7 +1453,15 @@
         "高危观察",
         "暂停新购",
         "客户端接入"
-      ]
+      ],
+      "review": {
+        "title": "微风网络机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/weifeng-network-airport-review/",
+        "status": "首轮实测",
+        "verdict": "高危观察，暂停新购",
+        "updated": "2026-12-03",
+        "reviewCount": 1
+      }
     },
     {
       "name": "榴莲云",
@@ -1224,7 +1483,15 @@
         "低价月付",
         "专用客户端",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "榴莲云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/",
+        "status": "首轮实测",
+        "verdict": "低价备用，先月付",
+        "updated": "2026-11-29",
+        "reviewCount": 1
+      }
     },
     {
       "name": "九云",
@@ -1246,7 +1513,15 @@
         "低价月付",
         "AI页面可访问",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "九云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/",
+        "status": "首轮实测",
+        "verdict": "低价备用，先月付",
+        "updated": "2026-09-23",
+        "reviewCount": 1
+      }
     },
     {
       "name": "闪电鼠",
@@ -1268,7 +1543,15 @@
         "低价月付",
         "专用客户端",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "闪电鼠机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/",
+        "status": "首轮实测",
+        "verdict": "低价备用，先月付",
+        "updated": "2026-09-28",
+        "reviewCount": 1
+      }
     },
     {
       "name": "神行加速",
@@ -1290,7 +1573,15 @@
         "专用客户端",
         "优惠码",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "神行加速机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/shenxingjiasu-airport-review/",
+        "status": "首轮实测",
+        "verdict": "低价备用，先月付",
+        "updated": "2026-09-29",
+        "reviewCount": 1
+      }
     },
     {
       "name": "ANDY CLOUD",
@@ -1311,7 +1602,15 @@
         "总榜收录",
         "通用订阅",
         "低价备用"
-      ]
+      ],
+      "review": {
+        "title": "ANDY CLOUD 机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/andycloud-airport-review/",
+        "status": "首轮实测",
+        "verdict": "低价备用，先月付",
+        "updated": "2026-09-23",
+        "reviewCount": 1
+      }
     },
     {
       "name": "环球梯",
@@ -1332,7 +1631,15 @@
         "总榜收录",
         "专用客户端",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "环球梯机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/huanqiuti-airport-review/",
+        "status": "首轮实测",
+        "verdict": "先月付观察，作为备用",
+        "updated": "2026-12-02",
+        "reviewCount": 1
+      }
     },
     {
       "name": "飞猫云",
@@ -1353,7 +1660,15 @@
         "总榜收录",
         "专用客户端",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "飞猫云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/feimaoyun-airport-review/",
+        "status": "首轮实测",
+        "verdict": "专线月付谨慎推荐",
+        "updated": "2026-11-24",
+        "reviewCount": 1
+      }
     },
     {
       "name": "FlowerCloud",
@@ -1394,7 +1709,15 @@
         "AnyTLS",
         "多地区",
         "公有云中转"
-      ]
+      ],
+      "review": {
+        "title": "影子机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/yingzi-airport-review/",
+        "status": "首轮实测",
+        "verdict": "月付短周期谨慎推荐",
+        "updated": "2026-08-26",
+        "reviewCount": 2
+      }
     },
     {
       "name": "可信云",
@@ -1415,7 +1738,15 @@
         "不限设备",
         "AI解锁",
         "专线小包"
-      ]
+      ],
+      "review": {
+        "title": "可信云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/kexinyun-airport-review/",
+        "status": "复测可用",
+        "verdict": "复测可用，先短期验证",
+        "updated": "2026-11-24",
+        "reviewCount": 3
+      }
     },
     {
       "name": "69云",
@@ -1475,7 +1806,15 @@
         "EMBY",
         "AnyTLS",
         "短周期先试"
-      ]
+      ],
+      "review": {
+        "title": "Bywave 机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/bywave-airport-review/",
+        "status": "首轮实测",
+        "verdict": "首轮晚间实测可用，已对照原入观察原因移出风险观察；先月付短周期验证，不建议年付",
+        "updated": "2026-11-07",
+        "reviewCount": 1
+      }
     },
     {
       "name": "TNTCloud",
@@ -1497,7 +1836,15 @@
         "日本/美国节点",
         "风险观察",
         "不建议长期付费"
-      ]
+      ],
+      "review": {
+        "title": "TNTCloud 机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/tntcloud-airport-review/",
+        "status": "首轮实测 + 风险观察",
+        "verdict": "仅短周期验证，不建议长期付费",
+        "updated": "2026-08-13",
+        "reviewCount": 1
+      }
     },
     {
       "name": "龙猫云",
@@ -1518,7 +1865,15 @@
         "总榜收录",
         "IPLC专线",
         "短周期验证"
-      ]
+      ],
+      "review": {
+        "title": "龙猫云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/longmaoyun-airport-review/",
+        "status": "首轮实测",
+        "verdict": "专线月付谨慎推荐",
+        "updated": "2026-08-12",
+        "reviewCount": 1
+      }
     },
     {
       "name": "拼好连",
@@ -1539,7 +1894,15 @@
         "总榜收录",
         "套餐涨价",
         "短周期核对"
-      ]
+      ],
+      "review": {
+        "title": "拼好连机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/",
+        "status": "复测与套餐更新",
+        "verdict": "价格优势不足，优先比较替代",
+        "updated": "2026-10-16",
+        "reviewCount": 4
+      }
     }
   ],
   "defunct": [
@@ -1573,13 +1936,13 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-11",
+    "version": "2026-12-13",
     "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "速界",
-      "锦云"
+      "全球云",
+      "秒秒云"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],
